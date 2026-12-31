@@ -1,0 +1,14 @@
+# Source and licensing register
+
+This project distributes original explanatory notes, mathematical rules and code, not source PDFs, transcriptions, article bodies, personal chart examples, private memos or prediction datasets. Titles and links in the catalogs are reference metadata only. Verify editions before citing individual pages; catalog entries are not evidence that every page was read. No private data or sources are required to use the toolkit.
+
+- Classical Jyotish: Brihat Parashara Hora Shastra (edition-specific), P. V. R. Narasimha Rao, *Vedic Astrology: An Integrated Approach* (chapters on signs, vargas, karakas, aspects, yogas, Ashtakavarga, timing, Tajika); Jaimini Sutras, Suryanarain Rao 1949 edition. Other titles are in the book catalog.
+- Nadi: R. G. Rao, *Bhrigu Nandi Nadi* and *Essence of Nadi Astrology*; Satyanarayana Naik, *Revelation from Naadi Jyotisha*. Separate lineages and editions; no palm-leaf matching.
+- Ashtakavarga contribution rule cross-check: https://raniastro.com/ashtakavarga-calculator and https://zodiascope.com/ashtakavarga-calculator/ (variants differ; the declared Rani Astro-style unreduced table has fixed totals).
+- Farfaraway (Gaurav Midha): https://www.farfaraway.co/blog ; original thematic notes and bibliographic URLs, not article text.
+- MIT astronomy primitives adapted from https://github.com/aryaminus/astro ; original attribution in THIRD_PARTY_LICENSE.txt. No other upstream implementation is bundled. The library is optional, not a bundled dependency: Swiss Ephemeris https://www.astro.com/swisseph/ ; its AGPL/commercial terms may apply to deployments using it. This project does not grant rights to that library or other third-party materials.
+- Western ephemeris references: https://www.astro.com/swisseph/ ; traditional profection/firdaria and lots method conventions vary. Chinese solar term rules and elemental cycles are described in knowledge/chinese/bazi.md.
+- Research pointers (no code redistributed): R01 nirajan/Vedic-Astrology-Books (metadata, books not licensed); R02 samarth1106/vedic-astrology-skill; R03 yishnu96/vedic-astrology-skill; R04 sairamsubramanyamtennis/skills; R05 hionnode/skills; R06 aryaminus/astro; R07 mrishabh7/kundali-mcp; R08 adarshj322/PromptTheStars; R09 VedAstro/VedAstro.
+- Predictive validity: S. Carlson, *A double-blind test of astrology*, Nature 318, 419–425 (1985), https://doi.org/10.1038/318419a0. No evidence of reliably better-than-chance chart-to-personality matching in that test, not a test of all traditions. Do not claim a scientific success rate from anecdotal agreement.
+
+MIT applies to original repository materials; third-party rights remain with their holders. Cite names/links fairly; do not redistribute protected books or article content. This is an educational toolkit, not scientific proof, professional advice or a prediction service.

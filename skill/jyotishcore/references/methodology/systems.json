@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "modes": [
+    {"id":"integrated","name":"Integrated multi-tradition","coverage":"computed Vedic/Western/BaZi with limited complementary methods"},
+    {"id":"vedic","name":"Parashari Jyotish","coverage":"computed subset: natal, D1–D60 sixteen mappings, panchanga, yogas, dasha, transits, Ashtakavarga"},
+    {"id":"western","name":"Western tropical","coverage":"computed subset: natal whole signs, major aspects, lots, profections, progressions, firdaria, returns"},
+    {"id":"bazi","name":"Chinese Four Pillars","coverage":"computed pillars, optional decade luck, Ten Gods, solar year"}
+  ],
+  "branches":[
+    {"name":"Nadi / Bhrigu Nandi Nadi","coverage":"directional groups and chart-based rules; advanced timing research-only"},
+    {"name":"Jaimini","coverage":"seven chara karakas, Karakamsha, rashi drishti, raw Upapada; Chara dasha research-only"},
+    {"name":"Tajika / Varshaphala","coverage":"sidereal return, Muntha; annual yogas, Varshesha and Mudda research-only"},
+    {"name":"KP","coverage":"research-only; no cusp/sublord implementation"},
+    {"name":"Muhurta / Prashna / Lal Kitab","coverage":"educational only; no event-specific or remedy guarantees"},
+    {"name":"Hellenistic / Persian-Arabic","coverage":"limited lots, sect, profections, firdaria; other time-lords research-only"},
+    {"name":"Chinese Zi Wei Dou Shu","coverage":"educational calendar/palace principles; verified lunar calendar and stars not implemented"},
+    {"name":"Japanese Nine Star Ki","coverage":"annual solar-year star only"},
+    {"name":"Tibetan","coverage":"educational; no full Phugpa, mewa/parkha calculation"},
+    {"name":"Burmese","coverage":"weekday symbol only"},
+    {"name":"Numerology","coverage":"date-reduction only; not astrology"}
+  ]
+}
